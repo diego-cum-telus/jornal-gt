@@ -16,6 +16,16 @@ Recruit Holdings reported ¥496.9 billion in profit attributable to parent share
 
 Group earnings include staffing and other businesses. Local employers' willingness to pay for hourly listings needs testing. The cited results are company-wide. They do not demonstrate product profitability in Guatemala.
 
+## Download evidence and profit test
+
+[Indeed on Google Play](https://play.google.com/store/apps/details?hl=en&id=com.indeed.android.jobsearch) shows **100M+ worldwide Android downloads**. This public lifetime threshold covers the entire reference app. It excludes iOS and cannot tell us how many users are active, local or paying. The prototype has no published install or profit history.
+
+No comparable Guatemala download figure was verified for this app. Measure local adoption directly.
+
+Track the first 100 new Guatemala installs by acquisition channel in a future release. Count activation when a user saves a shift and an application draft. Measure day-seven return among all new installs old enough to qualify. In the pilot use manual counts with consent. Keep sample data and staff installs separate.
+
+The proposed contribution per paid listing is **Q25**. Track payer conversion separately from installs, especially when one organization pays for several users. Subtract acquisition spending, support and actual fixed costs from the cohort’s revenue before judging profit. Stop paid promotion if the cost to win a payer exceeds three months of retained contribution for a subscription or one sale’s contribution for a one-off purchase.
+
 ## First 30 days
 
 1. **Week 1** — Interview ten restaurants and 25 workers about last-minute hiring and the information they need before applying.
