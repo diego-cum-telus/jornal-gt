@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Cajero",
+    "detail": "08:00 – 14:00",
+    "price": 35,
+    "zone": "Zona 1"
+  },
+  {
+    "name": "Limpieza",
+    "detail": "14:00 – 20:00",
+    "price": 45,
+    "zone": "Zona 4"
+  },
+  {
+    "name": "Recepción",
+    "detail": "09:00 – 17:00",
+    "price": 50,
+    "zone": "Zona 10"
+  },
+  {
+    "name": "Seguridad",
+    "detail": "20:00 – 04:00",
+    "price": 55,
+    "zone": "Zona 1"
+  },
+  {
+    "name": "Almacén",
+    "detail": "07:00 – 15:00",
+    "price": 40,
+    "zone": "Zona 10"
+  },
+  {
+    "name": "Transporte",
+    "detail": "10:00 – 18:00",
+    "price": 42,
+    "zone": "Zona 4"
+  }
+]
